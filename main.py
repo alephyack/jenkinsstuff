@@ -2,5 +2,5 @@ import numpy
 
 print("five guys burgers")
 
-def add(a, b):
-    return a + b
+def subtract(a, b):
+    return a - b

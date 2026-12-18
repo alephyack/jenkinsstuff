@@ -1,6 +1,6 @@
 import numpy
 
-print("five guys burgers")
+print("shake shack milkshake")
 
 def subtract(a, b):
     return a - b
